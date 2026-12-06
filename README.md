@@ -2,7 +2,7 @@
 
 I'm a senior Python backend engineer working on asynchronous services, Kafka event processing, and document search. At CDNvideo, I designed and maintained a cache-invalidation service that handled 10,000 requests per second across 300+ CDN nodes.
 
-## Open Source
+## Projects
 
 ### [trtvideo](https://github.com/egor-fedorov/trtvideo)
 
